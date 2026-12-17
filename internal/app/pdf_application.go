@@ -1,9 +1,9 @@
 package app
 
 import (
-	"danfse-service/internal/domain/localidade"
-	"danfse-service/internal/renderer"
-	"danfse-service/internal/service"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/localidade"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/renderer"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/service"
 )
 
 // NewPdfServiceWithDependencies cria o serviço de geração de PDF a partir de

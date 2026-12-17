@@ -3,9 +3,9 @@ package danfse
 
 import (
 	"context"
-	"danfse-service/internal/app"
-	"danfse-service/internal/domain/enums"
-	"danfse-service/internal/service"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/app"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/enums"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/service"
 	"fmt"
 )
 

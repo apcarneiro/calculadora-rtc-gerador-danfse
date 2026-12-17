@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	"danfse-service/internal/service"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/service"
 )
 
 type server struct {

@@ -2,8 +2,8 @@ package controller
 
 import (
 	"bytes"
-	"danfse-service/internal/domain/enums"
-	"danfse-service/internal/service"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/enums"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/service"
 	"errors"
 	"fmt"
 	"io"

@@ -1,7 +1,7 @@
 package service
 
 import (
-	"danfse-service/internal/domain/models"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/models"
 	"testing"
 )
 

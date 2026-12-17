@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"strings"
 
-	"danfse-service/internal/domain/presentation"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/presentation"
 
 	"github.com/carlos7ags/folio/barcode"
 	"github.com/carlos7ags/folio/document"

@@ -1,4 +1,4 @@
-module danfse-service
+module github.com/registrobr/calculadora-rtc-gerador-danfse
 
 go 1.27
 

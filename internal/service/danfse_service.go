@@ -3,7 +3,7 @@ package service
 import (
 	"context"
 
-	"danfse-service/internal/domain/enums"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/enums"
 )
 
 // ServicoGeracaoPdfDanfseDireto gera PDF a partir do modelo NFSe enriquecido,

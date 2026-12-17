@@ -4,8 +4,8 @@ import (
 	"log/slog"
 	"net/http"
 
-	_ "danfse-service/api/swagger"
-	"danfse-service/internal/service"
+	_ "github.com/registrobr/calculadora-rtc-gerador-danfse/api/swagger"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/service"
 	"github.com/labstack/echo/v5"
 	echo_middleware "github.com/labstack/echo/v5/middleware"
 	echo_swagger "github.com/swaggo/echo-swagger/v2"

@@ -17,10 +17,10 @@ import (
 	"syscall"
 	"time"
 
-	"danfse-service/internal/app"
-	"danfse-service/internal/config"
-	"danfse-service/internal/controller"
-	"danfse-service/internal/telemetry"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/app"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/config"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/controller"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/telemetry"
 )
 
 // Timeouts mínimos defensáveis do servidor HTTP. Não há WriteTimeout curto:

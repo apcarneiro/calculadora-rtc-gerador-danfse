@@ -3,7 +3,7 @@ package config
 import (
 	"testing"
 
-	"danfse-service/internal/service"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/service"
 )
 
 func TestEnvCarregarUsaDefaults(t *testing.T) {

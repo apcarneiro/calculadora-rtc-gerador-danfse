@@ -4,8 +4,8 @@ import (
 	"strings"
 	"time"
 
-	"danfse-service/internal/domain/models"
-	"danfse-service/internal/domain/presentation"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/models"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/presentation"
 )
 
 // ServicoApresentacaoDanfse é um apresentador puro sem I/O, banco de dados, XML

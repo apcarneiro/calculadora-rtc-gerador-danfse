@@ -3,7 +3,7 @@ package renderer
 import (
 	"math"
 
-	"danfse-service/internal/domain/presentation"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/presentation"
 	foliofont "github.com/carlos7ags/folio/font"
 )
 

@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	"danfse-service/internal/domain/models"
-	"danfse-service/internal/domain/presentation"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/models"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/presentation"
 )
 
 func TestApresentadorDanfse_MarcaDagua(t *testing.T) {

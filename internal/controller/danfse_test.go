@@ -2,14 +2,14 @@ package controller
 
 import (
 	"context"
-	"danfse-service/internal/domain/enums"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/enums"
 	"errors"
 	"net/http"
 	"net/http/httptest"
 	"strings"
 	"testing"
 
-	"danfse-service/internal/service"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/service"
 	"github.com/labstack/echo/v5"
 )
 

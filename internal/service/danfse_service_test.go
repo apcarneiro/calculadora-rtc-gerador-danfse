@@ -5,9 +5,9 @@ import (
 	"errors"
 	"testing"
 
-	"danfse-service/internal/domain/enums"
-	"danfse-service/internal/domain/models"
-	"danfse-service/internal/domain/presentation"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/enums"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/models"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/presentation"
 )
 
 // mockPreparador implementa PreparadorDanfse para testes.

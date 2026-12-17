@@ -3,9 +3,9 @@ package service
 import (
 	"bytes"
 	"context"
-	"danfse-service/internal/domain/enums"
-	"danfse-service/internal/domain/models"
-	"danfse-service/internal/domain/utils/utils_string"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/enums"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/models"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/utils/utils_string"
 	"encoding/xml"
 	"errors"
 	"fmt"

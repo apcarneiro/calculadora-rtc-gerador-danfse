@@ -2,9 +2,9 @@ package service
 
 import (
 	"context"
-	"danfse-service/internal/domain/enums"
-	"danfse-service/internal/domain/localidade"
-	"danfse-service/internal/domain/models"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/enums"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/localidade"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/models"
 	"fmt"
 	"strings"
 	"testing"

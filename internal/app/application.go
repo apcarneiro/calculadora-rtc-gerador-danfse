@@ -4,7 +4,7 @@ import (
 	"log/slog"
 	"net/http"
 
-	"danfse-service/internal/controller"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/controller"
 	"github.com/labstack/echo/v5"
 )
 

@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"danfse-service/internal/domain/presentation"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/presentation"
 )
 
 func TestLayout_CmToPtConversion(t *testing.T) {

@@ -10,11 +10,11 @@ import (
 	"strings"
 	"syscall/js"
 
-	pdfapp "danfse-service/internal/app"
-	"danfse-service/internal/domain/enums"
-	"danfse-service/internal/domain/localidade"
-	"danfse-service/internal/renderer"
-	"danfse-service/internal/service"
+	pdfapp "github.com/registrobr/calculadora-rtc-gerador-danfse/internal/app"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/enums"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/localidade"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/renderer"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/service"
 )
 
 // danfseRequest representa o conteúdo JSON recebido do JavaScript.

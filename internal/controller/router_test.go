@@ -7,8 +7,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"danfse-service/internal/domain/enums"
-	"danfse-service/internal/service"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/domain/enums"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/service"
 )
 
 // mockPdfService implements service.ServicoGeracaoPdf for testing.

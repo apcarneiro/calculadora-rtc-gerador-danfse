@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"danfse-service/internal/controller"
-	"danfse-service/internal/telemetry"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/controller"
+	"github.com/registrobr/calculadora-rtc-gerador-danfse/internal/telemetry"
 )
 
 // TestRun_FalhaConfigInvalida cobre o caminho de erro de configuração do boot:
